@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>上海权民环保技术有限公司 | 商业与工业场所专业虫害防制</title>
+  <meta name="description" content="上海权民环保技术有限公司专注为写字楼、工厂园区及连锁餐饮提供专业虫害防制（PCO）服务。持证团队规范施工，提供电子服务报告单。咨询电话：18018629953。" />
+  <style>
+    :root {
+      --primary: #0f172a;
+      --primary-hover: #0d9488;
+      --accent-bg: #e6f7f5;
+      --bg-page: #edf2f5;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+      --border: #dce4ea;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+      color: var(--text-main);
+      background: var(--bg-page);
+      line-height: 1.7;
+      padding-bottom: 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 28px; }
+
+    header {
+      background: rgba(237, 242, 245, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--primary);
+    }
+    .brand-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: #0d9488;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+    .brand-mark svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .nav-links { display: flex; gap: 32px; align-items: center; }
+    .nav-links a { font-size: 0.92rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s; }
+    .nav-links a:hover { color: #0d9488; }
+    .nav-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 9px 20px;
+      border-radius: 6px;
+      font-size: 0.88rem !important;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--primary-hover); }
+
+    .hero {
+      padding: 88px 0 84px;
+      border-bottom: 1px solid var(--border);
+      background-color: #f4f7f9;
+      background-image:
+        radial-gradient(circle at 85% 20%, rgba(13, 148, 136, 0.08) 0%, transparent 45%),
+        radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 100% 100%, 24px 24px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0d9488;
+      margin-bottom: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 20px;
+      height: 1.5px;
+      background: #0d9488;
+      display: inline-block;
+    }
+    .hero h1 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      margin-bottom: 22px;
+    }
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+    .cta-group { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 26px;
+      border-radius: 6px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: #0f172a;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+    }
+    .btn-primary:hover { background: #0d9488; }
+    .btn-outline { background: #ffffff; border: 1px solid var(--border); color: var(--text-main); }
+    .btn-outline:hover { border-color: #0d9488; color: #0d9488; }
+
+    .spec-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid #0d9488;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    }
+    .spec-header {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-light);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .spec-item {
+      display: flex;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .spec-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .spec-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #0d9488;
+      padding-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .spec-item strong { display: block; font-size: 0.98rem; font-weight: 600; margin-bottom: 3px; }
+    .spec-item span { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; }
+
+    section { padding: 88px 0; }
+    .section-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 48px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .section-title { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+    .section-sub { color: var(--text-muted); font-size: 0.96rem; max-width: 440px; }
+
+    .solutions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .sol-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 34px 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      transition: all 0.25s ease;
+    }
+    .sol-card:hover {
+      border-color: #0d9488;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+      transform: translateY(-2px);
+    }
+    .sol-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #0d9488;
+      background: var(--accent-bg);
+      padding: 4px 10px;
+      border-radius: 4px;
+      align-self: flex-start;
+      margin-bottom: 20px;
+    }
+    .sol-card h3 { font-size: 1.28rem; font-weight: 700; margin-bottom: 10px; }
+    .sol-lead { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .sol-list { list-style: none; }
+    .sol-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .sol-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #0d9488;
+    }
+    .sol-list li strong { color: var(--text-main); font-weight: 600; }
+
+    .process-section {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .process-section .eyebrow, .step-idx { color: #2dd4bf; }
+    .process-section .eyebrow::before { background: #2dd4bf; }
+    .process-section .section-sub, .step-box p { color: #94a3b8; }
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .step-box {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 22px;
+    }
+    .step-idx { font-size: 0.85rem; font-weight: 600; margin-bottom: 12px; display: block; }
+    .step-box h4 { font-size: 1.08rem; font-weight: 600; margin-bottom: 10px; color: #ffffff; }
+    .step-box p { font-size: 0.9rem; line-height: 1.65; }
+
+    #evidence { background: #f6f9fb; border-bottom: 1px solid var(--border); }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .photo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .photo-card img { width: 100%; height: 220px; object-fit: cover; background: var(--accent-bg); display: block; }
+    .photo-meta { padding: 18px 20px; }
+    .photo-meta strong { display: block; font-size: 0.96rem; margin-bottom: 4px; }
+    .photo-meta span { font-size: 0.85rem; color: var(--text-muted); }
+
+    .contact-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .contact-info h3 { font-size: 1.7rem; font-weight: 700; margin-bottom: 14px; }
+    .contact-info p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 8px; }
+    .contact-info p strong { color: var(--text-main); font-weight: 600; }
+    .phone-row { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .phone-label { font-size: 0.82rem; color: var(--text-light); display: block; margin-bottom: 4px; }
+    .phone-big { font-size: 2rem; font-weight: 700; color: #0d9488; letter-spacing: -0.02em; }
+    .qr-panel { text-align: center; border-left: 1px solid var(--border); padding-left: 40px; }
+    .qr-panel img { width: 144px; height: 144px; object-fit: cover; border: 1px solid var(--border); border-radius: 8px; padding: 6px; background: #ffffff; }
+    .qr-panel p { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--text-light);
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.85rem;
+    }
+
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--primary);
+      color: #ffffff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      z-index: 200;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .solutions-grid, .process-grid, .gallery, .contact-wrap { grid-template-columns: 1fr; }
+      .qr-panel { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 28px; }
+      .nav-links { display: none; }
+      .hero { padding: 56px 0; }
+      .hero h1 { font-size: 2rem; }
+      .contact-wrap { padding: 28px 24px; }
+      .mobile-bar { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </span>
+        上海权民环保技术有限公司
+      </div>
+      <nav class="nav-links">
+        <a href="#solutions">行业方案</a>
+        <a href="#process">服务流程</a>
+        <a href="#evidence">资质与报告</a>
+        <a href="#contact">联系我们</a>
+        <a class="nav-cta" href="tel:18018629953">18018629953</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">PCO 有害生物防制服务</div>
+        <h1>专注商业与工业场所<br />规范治理虫害，降低管理风险</h1>
+        <p class="hero-desc">
+          面向上海商务楼、工厂园区及连锁餐饮，提供先勘察、后定制的年度及专项消杀服务。持证技师规范用药，每次作业出具电子服务报告，让日常防控与卫生检查有据可依。
+        </p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="https://f.wps.cn/g/Pw5hKOu7/" target="_blank" rel="noopener noreferrer">在线提交需求 · 获取报价</a>
+          <a class="btn btn-outline" href="tel:18018629953">电话咨询：18018629953</a>
+        </div>
+      </div>
+
+      <div class="spec-panel">
+        <div class="spec-header">
+          <span>企业客户核心关注</span>
+          <span>STANDARD</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">01</span>
+          <div>
+            <strong>合规用药，安全可控</strong>
+            <span>选用正规登记药剂，按场所环境精准配比，兼顾防制效果与人员环境安全。</span>
+          </div>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">02</span>
+          <div>
+            <strong>电子服务报告留档</strong>
+            <span>每次施工均填写规范电子报告单，记录点位、用药及改善建议，便于应对检查。</span>
+          </div>
+        </div>
+        <div class="spec-item">
+          <span class="spec-num">03</span>
+          <div>
+            <strong>错峰作业，稳定履约</strong>
+            <span>根据企业营业与办公时间灵活排班，持证技师上门，减少对正常运营的干扰。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow">SOLUTIONS</div>
+          <h2 class="section-title">针对不同场所的虫害防制方案</h2>
+        </div>
+        <p class="section-sub">拒绝“一喷了之”，结合场所建筑结构与虫害习性，采取物理防制与规范用药相结合的综合治理。</p>
+      </div>
+
+      <div class="solutions-grid">
+        <div class="sol-card">
+          <span class="sol-tag">01 / 商务楼与写字楼</span>
+          <h3>隐蔽布控，零干扰办公</h3>
+          <p class="sol-lead">重点解决办公区蟑螂滋扰、茶水间异味蚊蝇及吊顶鼠患隐患。</p>
+          <ul class="sol-list">
+            <li><strong>无异味精准点杀：</strong>优先使用环保杀蟑胶饵处理茶水间、工位缝隙，不产生刺鼻气味。</li>
+            <li><strong>关键通道防鼠：</strong>在吊顶、弱电井、垃圾房及地下车库布设隐蔽监测点与物理防鼠设施。</li>
+            <li><strong>错峰施工排班：</strong>可配合安排非办公时段或周末作业，不影响企业正常运转。</li>
+          </ul>
+        </div>
+
+        <div class="sol-card">
+          <span class="sol-tag">02 / 工厂与仓储园区</span>
+          <h3>外围防线，配合合规留档</h3>
+          <p class="sol-lead">降低鼠类与飞虫侵入车间、污染原料的风险，建立长期防控记录。</p>
+          <ul class="sol-list">
+            <li><strong>结构漏洞排查：</strong>巡检厂区墙角、门底缝隙及管线穿墙孔，提供针对性物理封堵建议。</li>
+            <li><strong>多道防鼠防线：</strong>在厂区外围、装卸货台与仓库入口规范布控防鼠点位并定期巡检。</li>
+            <li><strong>规范记录交付：</strong>协助优化灭蝇灯等设施点位，每次服务输出完整电子报告以备查验。</li>
+          </ul>
+        </div>
+
+        <div class="sol-card">
+          <span class="sol-tag">03 / 连锁餐饮与后厨</span>
+          <h3>源头减密，保障食安卫生</h3>
+          <p class="sol-lead">针对后厨高温高湿、缝隙多、易反复的特点，建立稳定频次治理。</p>
+          <ul class="sol-list">
+            <li><strong>后厨死角治理：</strong>聚焦灶台下方、洗碗间、排水沟及储藏室，重点防治德国小蠊与鼠患。</li>
+            <li><strong>分类分级施药：</strong>结合胶饵点杀与重点区域滞留喷洒，快速压低虫害密度。</li>
+            <li><strong>配合营业节奏：</strong>闭店后规范作业，提供完整消杀记录单配合商场及常规卫生检查。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="process-section">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow">WORKFLOW</div>
+          <h2 class="section-title">标准化服务流程</h2>
+        </div>
+        <p class="section-sub">从初次勘察到长期履约，每一步清晰透明。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step-box">
+          <span class="step-idx">STEP 01</span>
+          <h4>现场勘察与评估</h4>
+          <p>实地查看场所面积、装修复杂度及卫生重点，定位虫害入侵通道与滋生源头。</p>
+        </div>
+        <div class="step-box">
+          <span class="step-idx">STEP 02</span>
+          <h4>定制方案与报价</h4>
+          <p>结合场所风险等级与管理需求，明确服务频次、防制措施及清晰报价。</p>
+        </div>
+        <div class="step-box">
+          <span class="step-idx">STEP 03</span>
+          <h4>持证团队规范施工</h4>
+          <p>专业技师按约定排班上门，规范实施物理布控与药剂处理，严控作业安全。</p>
+        </div>
+        <div class="step-box">
+          <span class="step-idx">STEP 04</span>
+          <h4>电子报告与跟进</h4>
+          <p>单次作业完成后提交电子服务报告单，同步环境改善建议，持续跟踪防制效果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="evidence">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow">CREDENTIALS</div>
+          <h2 class="section-title">资质与交付样例</h2>
+        </div>
+        <p class="section-sub">真实证照、规范现场与脱敏报告样例，合作前可随时查验。</p>
+      </div>
+      <div class="gallery">
+        <div class="photo-card">
+          <img src="images/cert.jpg" alt="营业执照与公司资质" />
+          <div class="photo-meta">
+            <strong>营业执照与从业资质</strong>
+            <span>正规注册企业，技师持证上岗</span>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="images/work1.jpg" alt="商业与工业场所规范作业" />
+          <div class="photo-meta">
+            <strong>现场规范作业实拍</strong>
+            <span>标准化器械与防护，严守场所管理规定</span>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="images/work2.jpg" alt="电子服务报告单样例" />
+          <div class="photo-meta">
+            <strong>电子服务报告单（脱敏样例）</strong>
+            <span>每次作业留存记录，便于企业内部归档与检查</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top: 20px;">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <div class="eyebrow">CONTACT</div>
+          <h3>预约上门勘察与方案报价</h3>
+          <p><strong>企业名称：</strong>上海权民环保技术有限公司</p>
+          <p><strong>重点区域：</strong>上海徐汇、虹口、杨浦及周边商务与工业区（其他区域欢迎电询）</p>
+          <div class="phone-row">
+            <span class="phone-label">业务咨询与勘察预约热线</span>
+            <a class="phone-big" href="tel:18018629953">18018629953</a>
+            <div style="margin-top: 16px;">
+              <a class="btn btn-primary" href="https://f.wps.cn/g/Pw5hKOu7/" target="_blank" rel="noopener noreferrer">在线填写勘察预约表 →</a>
+            </div>
+          </div>
+        </div>
+        <div class="qr-panel">
+          <img src="images/wechat.jpg" alt="扫码咨询或填写表单" />
+          <p>微信扫码 · 30秒提交消杀需求</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 上海权民环保技术有限公司 版权所有 · 商业与工业场所专业虫害防制
+  </footer>
+
+  <a class="mobile-bar" href="tel:18018629953">电话预约勘察：18018629953</a>
+
+</body>
+</html>
